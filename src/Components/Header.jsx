@@ -14,7 +14,7 @@ const Header = () => {
 
                     {/* Logo */}
 
-                    <NavLink to="/" className="navbar-brand">
+                    <NavLink to="/buy" className="navbar-brand">
 
                         <img
                             src={logo}

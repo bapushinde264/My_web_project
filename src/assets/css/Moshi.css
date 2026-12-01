@@ -1,0 +1,74 @@
+.property-section {
+    padding: 40px 0;
+}
+
+.property-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.property-content {
+    padding: 20px;
+}
+
+.property-content h2 {
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.property-content p {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+.register-btn {
+    margin-top: 15px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    background-color: blueviolet;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.register-btn:hover {
+    background-color: #5e18a5;
+    color: white;
+}
+
+@media (max-width: 767px) {
+
+    .property-section {
+        padding: 25px 10px;
+    }
+
+    .property-img {
+        height: 250px;
+        border-radius: 10px;
+    }
+
+    .property-content {
+        padding: 15px 5px;
+    }
+
+    .property-content h2 {
+        font-size: 24px;
+    }
+
+    .property-content p {
+        font-size: 15px;
+        line-height: 1.6;
+        text-align: justify;
+    }
+
+    .register-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+}

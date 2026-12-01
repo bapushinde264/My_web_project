@@ -1,7 +1,7 @@
 /* ================= BODY ================= */
 .about-section {
     background-image: url('../images/background3.avif');
-     background: linear-gradient(135deg, #9dc5c3, #f5f5dc);
+    background: linear-gradient(135deg, #9dc5c3, #f5f5dc);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;

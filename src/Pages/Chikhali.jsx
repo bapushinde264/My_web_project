@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 
-import '../assets/css/chikhali.css';
+import '../assets/css/Chikhali.css';
 
 import ChikhaliKitchen from '../assets/images/Chikhali_kitchen.jpeg';
 import Bedroom from '../assets/images/Bedroom_img.jpg';

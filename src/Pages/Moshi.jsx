@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 
-import '../assets/css/moshi.css';
+import '../assets/css/Moshi.css';
 import MoshiKitchen from '../assets/images/Chikhali_kitchen.jpeg';
 import Bedroom from '../assets/images/Bedroom_img.jpg';
 import Hall from '../assets/images/Hall_img.jpg';
